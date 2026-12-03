@@ -1,6 +1,6 @@
 Name:           unity-asset-pool
 Version:        0.8.23
-Release:        2
+Release:        3
 License:        CC-BY-SA
 Summary:        Pool of assets for Unity (icons)
 Url:            https://launchpad.net/unity-asset-pool
